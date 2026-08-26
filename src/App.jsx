@@ -288,7 +288,7 @@ function App() {
 
       <div className="tabela-wrap">
         {!mostrarLista ? (
-          <p className="avisos">Clique em “Listar alunos” para visualizar a tabela.</p>
+          <p className="avisos">Clique em “Listar alunos” para visualizar a tabela. TESTANDO</p>
         ) : (
           <table>
             <thead>
